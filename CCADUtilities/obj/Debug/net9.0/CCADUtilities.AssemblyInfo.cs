@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CCADUtilities")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ab82e70b456905280e3d601205c3ad54beba9b52")]
 [assembly: System.Reflection.AssemblyProductAttribute("CCADUtilities")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CCADUtilities")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

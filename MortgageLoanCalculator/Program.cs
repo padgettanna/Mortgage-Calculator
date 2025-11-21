@@ -11,6 +11,7 @@ public class Program
     public static void Main(string[] args)
     {
         Console.Clear();
+        Console.WriteLine(oh.BoxedMessage("Welcome to the World's Best Mortgage Calculator!", '*', 51));
         bool shouldContinue = true;
 
         while (shouldContinue)

@@ -21,3 +21,4 @@ C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\MortgageCa
 C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\MortgageCalculatorLogic\obj\Debug\net9.0\refint\MortgageCalculatorLogic.dll
 C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\MortgageCalculatorLogic\obj\Debug\net9.0\MortgageCalculatorLogic.pdb
 C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\MortgageCalculatorLogic\obj\Debug\net9.0\ref\MortgageCalculatorLogic.dll
+C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\MortgageCalculatorLogic\obj\Debug\net9.0\MortgageCalculatorLogic.sourcelink.json

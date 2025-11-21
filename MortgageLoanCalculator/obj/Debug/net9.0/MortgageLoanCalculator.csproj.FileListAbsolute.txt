@@ -18,3 +18,4 @@ C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\MortgageLo
 C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\MortgageLoanCalculator\obj\Debug\net9.0\MortgageLoanCalculator.pdb
 C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\MortgageLoanCalculator\obj\Debug\net9.0\MortgageLoanCalculator.genruntimeconfig.cache
 C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\MortgageLoanCalculator\obj\Debug\net9.0\ref\MortgageLoanCalculator.dll
+C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\MortgageLoanCalculator\obj\Debug\net9.0\MortgageLoanCalculator.sourcelink.json

@@ -21,3 +21,4 @@ C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\CCADUtilit
 C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\CCADUtilities\obj\Debug\net9.0\refint\CCADUtilities.dll
 C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\CCADUtilities\obj\Debug\net9.0\CCADUtilities.pdb
 C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\CCADUtilities\obj\Debug\net9.0\ref\CCADUtilities.dll
+C:\Users\annap\MSSA\CSharpProjects\MortgageLoanCalculatorStarterFiles\CCADUtilities\obj\Debug\net9.0\CCADUtilities.sourcelink.json

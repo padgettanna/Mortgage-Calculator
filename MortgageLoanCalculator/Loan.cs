@@ -168,10 +168,10 @@ public class Loan
             $"Decision | {Decision}",
         };
 
-        Console.WriteLine(oh.BoxedListWithTitleTwoComponents("Loan Information:", data, 50));
+        Console.WriteLine(oh.BoxedListWithTitleTwoComponents("Loan Information", data, 50));
         if (Decision == "DENY")
         {
-            Console.WriteLine(oh.BoxedMessage($"{GiveRecommendation()}", '-', GiveRecommendation().Length));
+            Console.WriteLine(oh.BoxedMessage($"{GiveRecommendation()}", '-', GiveRecommendation().Length + 3));
         }
     }
     public override string ToString()
